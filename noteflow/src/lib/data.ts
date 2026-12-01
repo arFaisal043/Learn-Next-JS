@@ -25,28 +25,28 @@ export const notes: Note[] = [
     category: "Development",
     createdAt: "November 28, 2026",
   },
-  {
-    id: 4,
-    title: "Daily Goals",
-    content:
-      "Complete DSA practice, study Next.js, and work on a personal project.",
-    category: "Personal",
-    createdAt: "November 27, 2026",
-  },
-  {
-    id: 5,
-    title: "Database Concepts",
-    content:
-      "Revise SQL joins, indexing, normalization, transactions, and database design.",
-    category: "Learning",
-    createdAt: "November 26, 2026",
-  },
-  {
-    id: 6,
-    title: "Ideas for Tomorrow",
-    content:
-      "Explore new project opportunities and improve existing development skills.",
-    category: "Personal",
-    createdAt: "November 25, 2026",
-  },
+  // {
+  //   id: 4,
+  //   title: "Daily Goals",
+  //   content:
+  //     "Complete DSA practice, study Next.js, and work on a personal project.",
+  //   category: "Personal",
+  //   createdAt: "November 27, 2026",
+  // },
+  // {
+  //   id: 5,
+  //   title: "Database Concepts",
+  //   content:
+  //     "Revise SQL joins, indexing, normalization, transactions, and database design.",
+  //   category: "Learning",
+  //   createdAt: "November 26, 2026",
+  // },
+  // {
+  //   id: 6,
+  //   title: "Ideas for Tomorrow",
+  //   content:
+  //     "Explore new project opportunities and improve existing development skills.",
+  //   category: "Personal",
+  //   createdAt: "November 25, 2026",
+  // },
 ];
